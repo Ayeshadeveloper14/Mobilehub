@@ -1,0 +1,6 @@
+{
+  "name": "MobileHub",
+  "description": "Premium industrial-standard mobile e-commerce platform for smartphones, featuring full checkout flows, saved wishlists, comparative panels, real-time search, and admin dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
